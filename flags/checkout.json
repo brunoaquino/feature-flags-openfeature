@@ -1,0 +1,35 @@
+{
+  "checkout.express-lane": {
+    "type": "boolean",
+    "disabled": false,
+    "defaultVariant": "off",
+    "variants": {
+      "on": true,
+      "off": false
+    },
+    "rules": [
+      {
+        "attribute": "targetingKey",
+        "op": "in",
+        "values": ["user-beta-1", "user-beta-2"],
+        "variant": "on"
+      },
+      {
+        "attribute": "email",
+        "op": "endsWith",
+        "values": ["@beta.elvoro.example"],
+        "variant": "on"
+      }
+    ]
+  },
+  "checkout.surcharge-bps": {
+    "type": "number",
+    "disabled": false,
+    "defaultVariant": "none",
+    "variants": {
+      "none": 0,
+      "surge": 150
+    },
+    "rules": []
+  }
+}
